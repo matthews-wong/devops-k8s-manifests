@@ -7,6 +7,9 @@ Kubernetes manifests for a lightweight, stateless HTTP echo service demonstratin
 - **Deployment**: 2 replicas with rolling update strategy and resource quotas.
 - **Service**: ClusterIP exposing port 8080.
 - **ConfigMap**: Environment configuration for the echo service.
+- **HPA**: HorizontalPodAutoscaler for scaling.
+- **NetworkPolicy**: Strict network isolation.
+- **PDB**: PodDisruptionBudget for availability.
 
 ## Usage
 
