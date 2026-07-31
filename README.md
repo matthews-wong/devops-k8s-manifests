@@ -10,6 +10,8 @@ Kubernetes manifests for a lightweight, stateless HTTP echo service demonstratin
 - **HPA**: HorizontalPodAutoscaler for scaling.
 - **NetworkPolicy**: Strict network isolation.
 - **PDB**: PodDisruptionBudget for availability.
+- **Ingress**: External routing rules with TLS redirect.
+- **ServiceMonitor**: Prometheus metrics scraping configuration.
 
 ## Usage
 
