@@ -1,0 +1,15 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: echo-servicemonitor
+  namespace: default
+  labels:
+    app.kubernetes.io/name: echo-service
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: echo-service
+  endpoints:
+  - port: http
+    interval: 30s
+    path: /metrics
